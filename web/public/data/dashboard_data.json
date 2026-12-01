@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-27 21:51:24 UTC",
-  "total_signals": 327,
+  "last_updated": "2026-12-01 03:39:09 UTC",
+  "total_signals": 336,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -2943,6 +2943,87 @@
       "price": 29.14,
       "gain_pct": 6.23,
       "rvol": 0.47,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "SMMT",
+      "price": 20.41,
+      "gain_pct": 19.22,
+      "rvol": 11.61,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "NLST",
+      "price": 5.55,
+      "gain_pct": 32.14,
+      "rvol": 1.28,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "LIND",
+      "price": 40.56,
+      "gain_pct": 0.57,
+      "rvol": 16.95,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "BE",
+      "price": 192.42,
+      "gain_pct": 14.43,
+      "rvol": 1.39,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "VSAT",
+      "price": 73.82,
+      "gain_pct": 8.29,
+      "rvol": 1.48,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "NET",
+      "price": 331.75,
+      "gain_pct": 7.12,
+      "rvol": 2.33,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "IQMX",
+      "price": 8.64,
+      "gain_pct": 6.8,
+      "rvol": 0.86,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "CIFR",
+      "price": 6.32,
+      "gain_pct": 10.49,
+      "rvol": 1.02,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "KRSA",
+      "price": 44.66,
+      "gain_pct": 8.35,
+      "rvol": 3.08,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
