@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-02 11:39:31 UTC",
-  "total_signals": 346,
+  "last_updated": "2026-12-03 15:43:07 UTC",
+  "total_signals": 356,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -3113,6 +3113,96 @@
       "ticker": "OUST",
       "price": 33.04,
       "gain_pct": 8.63,
+      "rvol": 1.26,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "NTSK",
+      "price": 36.62,
+      "gain_pct": 16.22,
+      "rvol": 1.21,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "LSCC",
+      "price": 152.71,
+      "gain_pct": 10.39,
+      "rvol": 1.43,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "QNT",
+      "price": 52.96,
+      "gain_pct": 9.82,
+      "rvol": 1.88,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "IONQ",
+      "price": 33.76,
+      "gain_pct": 9.27,
+      "rvol": 1.68,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "PANW",
+      "price": 471.67,
+      "gain_pct": 5.71,
+      "rvol": 0.98,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "FFIV",
+      "price": 386.92,
+      "gain_pct": 8.68,
+      "rvol": 1.25,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "SAIC",
+      "price": 174.48,
+      "gain_pct": 10.78,
+      "rvol": 0.8,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "OKTA",
+      "price": 242.1,
+      "gain_pct": 5.46,
+      "rvol": 0.42,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "ZS",
+      "price": 304.63,
+      "gain_pct": 5.3,
+      "rvol": 0.77,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "QBTS",
+      "price": 10.8,
+      "gain_pct": 8.73,
       "rvol": 1.26,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
