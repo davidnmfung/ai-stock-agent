@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03 15:43:07 UTC",
-  "total_signals": 356,
+  "last_updated": "2026-12-04 08:47:09 UTC",
+  "total_signals": 366,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -3204,6 +3204,96 @@
       "price": 10.8,
       "gain_pct": 8.73,
       "rvol": 1.26,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "NTSK",
+      "price": 37.03,
+      "gain_pct": 17.52,
+      "rvol": 2.72,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "QNT",
+      "price": 56.15,
+      "gain_pct": 16.45,
+      "rvol": 4.49,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "IONQ",
+      "price": 34.64,
+      "gain_pct": 12.12,
+      "rvol": 3.88,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "BIIB",
+      "price": 308.25,
+      "gain_pct": 12.13,
+      "rvol": 5.19,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "FFIV",
+      "price": 391.9,
+      "gain_pct": 10.08,
+      "rvol": 3.6,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "LSCC",
+      "price": 143.97,
+      "gain_pct": 3.7,
+      "rvol": 4.14,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "SAIL",
+      "price": 27.46,
+      "gain_pct": 10.68,
+      "rvol": 2.03,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "RBRK",
+      "price": 118.74,
+      "gain_pct": 11.45,
+      "rvol": 1.02,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "RGTI",
+      "price": 12.03,
+      "gain_pct": 10.27,
+      "rvol": 3.25,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "QLYS",
+      "price": 243.7,
+      "gain_pct": 9.57,
+      "rvol": 1.98,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
