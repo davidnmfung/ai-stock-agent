@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04 21:25:15 UTC",
-  "total_signals": 376,
+  "last_updated": "2026-12-05 02:59:56 UTC",
+  "total_signals": 386,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -3380,6 +3380,96 @@
     },
     {
       "date": "2026-12-04",
+      "ticker": "PBLS",
+      "price": 41.88,
+      "gain_pct": 5.07,
+      "rvol": 1.19,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "ATRC",
+      "price": 66.02,
+      "gain_pct": 17.91,
+      "rvol": 3.67,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "S",
+      "price": 31.89,
+      "gain_pct": 9.17,
+      "rvol": 3.25,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "DOCU",
+      "price": 88.28,
+      "gain_pct": 0.67,
+      "rvol": 3.01,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "VSXY",
+      "price": 75.92,
+      "gain_pct": 4.33,
+      "rvol": 0.98,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "FTNT",
+      "price": 178.25,
+      "gain_pct": 4.14,
+      "rvol": 1.77,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "TTAN",
+      "price": 77.08,
+      "gain_pct": 0.76,
+      "rvol": 1.19,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "AKAM",
+      "price": 108.82,
+      "gain_pct": 3.57,
+      "rvol": 1.73,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "ETON",
+      "price": 72.16,
+      "gain_pct": 6.2,
+      "rvol": 2.42,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-05",
+      "ticker": "DFTX",
+      "price": 35.81,
+      "gain_pct": 6.83,
+      "rvol": 1.32,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-05",
       "ticker": "PBLS",
       "price": 41.88,
       "gain_pct": 5.07,
