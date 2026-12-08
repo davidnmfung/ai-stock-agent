@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05 02:59:56 UTC",
-  "total_signals": 386,
+  "last_updated": "2026-12-08 02:50:29 UTC",
+  "total_signals": 396,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -3474,6 +3474,96 @@
       "price": 41.88,
       "gain_pct": 5.07,
       "rvol": 1.19,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "AGXI",
+      "price": 130.0,
+      "gain_pct": 565.3,
+      "rvol": 10.63,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "MOD",
+      "price": 189.06,
+      "gain_pct": -9.0,
+      "rvol": 5.31,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "BLSH",
+      "price": 19.98,
+      "gain_pct": 15.36,
+      "rvol": 1.41,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "MMSI",
+      "price": 91.09,
+      "gain_pct": 10.04,
+      "rvol": 4.0,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "BHFAP",
+      "price": 12.99,
+      "gain_pct": 3.84,
+      "rvol": 1.78,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "FRHC",
+      "price": 143.02,
+      "gain_pct": 13.96,
+      "rvol": 1.29,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "RBLX",
+      "price": 64.5,
+      "gain_pct": -2.29,
+      "rvol": 2.93,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "COIN",
+      "price": 98.55,
+      "gain_pct": 8.6,
+      "rvol": 1.14,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "MAT",
+      "price": 14.78,
+      "gain_pct": 6.64,
+      "rvol": 3.49,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "SM",
+      "price": 31.74,
+      "gain_pct": 4.75,
+      "rvol": 2.8,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
