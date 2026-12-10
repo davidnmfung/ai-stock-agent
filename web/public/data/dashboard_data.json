@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08 23:57:55 UTC",
-  "total_signals": 405,
+  "last_updated": "2026-12-10 03:58:55 UTC",
+  "total_signals": 415,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -3645,6 +3645,96 @@
       "price": 131.22,
       "gain_pct": 9.22,
       "rvol": 3.88,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "MBX",
+      "price": 80.38,
+      "gain_pct": 17.34,
+      "rvol": 14.42,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "AVAV",
+      "price": 140.05,
+      "gain_pct": 13.2,
+      "rvol": 6.84,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "CHWY",
+      "price": 26.38,
+      "gain_pct": 6.8,
+      "rvol": 5.45,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "MOD",
+      "price": 251.0,
+      "gain_pct": -0.81,
+      "rvol": 6.9,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "DNTH",
+      "price": 98.09,
+      "gain_pct": 3.5,
+      "rvol": 2.16,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "NAVN",
+      "price": 33.84,
+      "gain_pct": 2.25,
+      "rvol": 3.39,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "MARA",
+      "price": 5.52,
+      "gain_pct": 13.81,
+      "rvol": 1.52,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "CIFR",
+      "price": 7.55,
+      "gain_pct": 15.27,
+      "rvol": 1.29,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "VKTX",
+      "price": 34.95,
+      "gain_pct": 12.09,
+      "rvol": 2.27,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "FRVO",
+      "price": 12.83,
+      "gain_pct": 12.84,
+      "rvol": 0.95,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
