@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11 06:28:00 UTC",
-  "total_signals": 424,
+  "last_updated": "2026-12-12 06:25:26 UTC",
+  "total_signals": 434,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -3816,6 +3816,96 @@
       "price": 12.36,
       "gain_pct": 2.91,
       "rvol": 4.01,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "TRLN",
+      "price": 31.01,
+      "gain_pct": 19.22,
+      "rvol": 1.66,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "AGLT",
+      "price": 10.42,
+      "gain_pct": 14.51,
+      "rvol": 1.62,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "ULCC",
+      "price": 9.17,
+      "gain_pct": 6.01,
+      "rvol": 2.82,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "MMYT",
+      "price": 60.2,
+      "gain_pct": 11.3,
+      "rvol": 2.97,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "ALK",
+      "price": 39.09,
+      "gain_pct": 5.62,
+      "rvol": 1.73,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "UAL",
+      "price": 113.19,
+      "gain_pct": 5.52,
+      "rvol": 2.38,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "ALGT",
+      "price": 95.34,
+      "gain_pct": 4.78,
+      "rvol": 1.2,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "SHOP",
+      "price": 161.28,
+      "gain_pct": 9.91,
+      "rvol": 9.54,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "SEZL",
+      "price": 151.5,
+      "gain_pct": 10.25,
+      "rvol": 1.48,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-12",
+      "ticker": "LTM",
+      "price": 53.57,
+      "gain_pct": 4.45,
+      "rvol": 3.83,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
