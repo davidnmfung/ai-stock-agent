@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16 06:23:32 UTC",
-  "total_signals": 444,
+  "last_updated": "2026-12-16 21:35:00 UTC",
+  "total_signals": 454,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -3996,6 +3996,96 @@
       "price": 36.74,
       "gain_pct": 1.83,
       "rvol": 1.85,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "ALKS",
+      "price": 67.91,
+      "gain_pct": 11.33,
+      "rvol": 4.92,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "XENE",
+      "price": 52.86,
+      "gain_pct": -1.1,
+      "rvol": 8.47,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "FRVO",
+      "price": 16.55,
+      "gain_pct": 11.9,
+      "rvol": 2.63,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "JBL",
+      "price": 287.42,
+      "gain_pct": 0.12,
+      "rvol": 3.16,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "WOR",
+      "price": 64.95,
+      "gain_pct": 3.95,
+      "rvol": 4.55,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "TXG",
+      "price": 71.67,
+      "gain_pct": 14.53,
+      "rvol": 1.21,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "CBRS",
+      "price": 127.61,
+      "gain_pct": 7.96,
+      "rvol": 2.24,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "EXK",
+      "price": 7.79,
+      "gain_pct": 0.13,
+      "rvol": 6.58,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "ORKA",
+      "price": 121.75,
+      "gain_pct": 14.35,
+      "rvol": 2.39,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "TWST",
+      "price": 115.91,
+      "gain_pct": 12.1,
+      "rvol": 0.49,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
