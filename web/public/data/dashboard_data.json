@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17 01:56:36 UTC",
-  "total_signals": 454,
+  "last_updated": "2026-12-17 18:15:26 UTC",
+  "total_signals": 464,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -4086,6 +4086,96 @@
       "price": 115.91,
       "gain_pct": 12.1,
       "rvol": 0.49,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "MRNA",
+      "price": 268.92,
+      "gain_pct": 2.65,
+      "rvol": 3.95,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "AGLT",
+      "price": 12.43,
+      "gain_pct": 20.91,
+      "rvol": 1.18,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "BMNR",
+      "price": 12.3,
+      "gain_pct": 7.38,
+      "rvol": 0.68,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "KMX",
+      "price": 56.75,
+      "gain_pct": 7.08,
+      "rvol": 1.29,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "ALAB",
+      "price": 236.29,
+      "gain_pct": 7.06,
+      "rvol": 0.66,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "SITM",
+      "price": 177.05,
+      "gain_pct": 7.89,
+      "rvol": 0.75,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "CRDO",
+      "price": 104.68,
+      "gain_pct": 7.19,
+      "rvol": 0.85,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "PENG",
+      "price": 42.73,
+      "gain_pct": 5.85,
+      "rvol": 0.4,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "CIFR",
+      "price": 7.38,
+      "gain_pct": 7.16,
+      "rvol": 1.25,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "MXL",
+      "price": 54.1,
+      "gain_pct": 5.93,
+      "rvol": 0.85,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
