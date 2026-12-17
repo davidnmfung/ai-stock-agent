@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17 18:15:26 UTC",
-  "total_signals": 464,
+  "last_updated": "2026-12-17 22:15:13 UTC",
+  "total_signals": 466,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -4176,6 +4176,24 @@
       "price": 54.1,
       "gain_pct": 5.93,
       "rvol": 0.85,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "GLXY",
+      "price": 10.48,
+      "gain_pct": 8.15,
+      "rvol": 1.82,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "INFQ",
+      "price": 9.95,
+      "gain_pct": 9.22,
+      "rvol": 0.89,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
