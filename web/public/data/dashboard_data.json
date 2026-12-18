@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17 22:15:13 UTC",
-  "total_signals": 466,
+  "last_updated": "2026-12-18 18:00:26 UTC",
+  "total_signals": 476,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -4194,6 +4194,96 @@
       "price": 9.95,
       "gain_pct": 9.22,
       "rvol": 0.89,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "QNT",
+      "price": 66.5,
+      "gain_pct": 13.85,
+      "rvol": 1.01,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "IQMX",
+      "price": 15.27,
+      "gain_pct": 15.42,
+      "rvol": 1.51,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "RGTI",
+      "price": 12.69,
+      "gain_pct": 15.05,
+      "rvol": 0.93,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "LEGN",
+      "price": 20.15,
+      "gain_pct": 12.01,
+      "rvol": 1.33,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "BB",
+      "price": 12.74,
+      "gain_pct": 11.56,
+      "rvol": 2.76,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "LIFE",
+      "price": 45.85,
+      "gain_pct": 10.82,
+      "rvol": 0.52,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "IONQ",
+      "price": 36.15,
+      "gain_pct": 12.41,
+      "rvol": 0.95,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "QBTS",
+      "price": 10.16,
+      "gain_pct": 11.71,
+      "rvol": 0.91,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "ATEN",
+      "price": 43.9,
+      "gain_pct": 7.29,
+      "rvol": 0.92,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "CORZ",
+      "price": 11.98,
+      "gain_pct": 8.32,
+      "rvol": 0.53,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
