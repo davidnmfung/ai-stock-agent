@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18 18:00:26 UTC",
-  "total_signals": 476,
+  "last_updated": "2026-12-18 21:51:53 UTC",
+  "total_signals": 482,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -4284,6 +4284,60 @@
       "price": 11.98,
       "gain_pct": 8.32,
       "rvol": 0.53,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "LBTYB",
+      "price": 17.0,
+      "gain_pct": 27.29,
+      "rvol": 6.91,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "ANT",
+      "price": 155.07,
+      "gain_pct": 12.65,
+      "rvol": 2.89,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "FLY",
+      "price": 21.27,
+      "gain_pct": 16.68,
+      "rvol": 1.65,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "DAN",
+      "price": 20.95,
+      "gain_pct": 12.03,
+      "rvol": 3.58,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "LUMN",
+      "price": 5.3,
+      "gain_pct": 11.34,
+      "rvol": 2.03,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "RBRK",
+      "price": 131.25,
+      "gain_pct": 7.49,
+      "rvol": 2.03,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
