@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22 02:53:07 UTC",
-  "total_signals": 502,
+  "last_updated": "2026-12-22 19:51:14 UTC",
+  "total_signals": 512,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -4518,6 +4518,96 @@
       "price": 143.16,
       "gain_pct": 8.88,
       "rvol": 1.31,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "MP",
+      "price": 41.58,
+      "gain_pct": 8.45,
+      "rvol": 3.44,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "DAO",
+      "price": 17.95,
+      "gain_pct": 9.32,
+      "rvol": 1.49,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "USAR",
+      "price": 5.66,
+      "gain_pct": 7.92,
+      "rvol": 1.68,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "IQMX",
+      "price": 14.28,
+      "gain_pct": 8.22,
+      "rvol": 0.26,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "KBR",
+      "price": 37.9,
+      "gain_pct": 4.54,
+      "rvol": 0.36,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "BEKE",
+      "price": 18.96,
+      "gain_pct": 1.04,
+      "rvol": 0.6,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "TREX",
+      "price": 50.85,
+      "gain_pct": 4.82,
+      "rvol": 0.7,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "GPOR",
+      "price": 148.3,
+      "gain_pct": 2.94,
+      "rvol": 0.28,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "RRC",
+      "price": 47.55,
+      "gain_pct": 2.83,
+      "rvol": 0.3,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "EXE",
+      "price": 85.43,
+      "gain_pct": 2.68,
+      "rvol": 0.31,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
