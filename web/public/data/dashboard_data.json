@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23 00:13:59 UTC",
-  "total_signals": 522,
+  "last_updated": "2026-12-23 19:29:58 UTC",
+  "total_signals": 530,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -4698,6 +4698,78 @@
       "price": 22.96,
       "gain_pct": 4.13,
       "rvol": 0.93,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "ALM",
+      "price": 9.52,
+      "gain_pct": 7.81,
+      "rvol": 2.48,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "SA",
+      "price": 24.15,
+      "gain_pct": 6.76,
+      "rvol": 2.0,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "ANT",
+      "price": 152.14,
+      "gain_pct": 8.27,
+      "rvol": 0.46,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "ABVX",
+      "price": 83.31,
+      "gain_pct": 8.38,
+      "rvol": 0.6,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "CRWV",
+      "price": 55.88,
+      "gain_pct": 7.72,
+      "rvol": 0.41,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "APLD",
+      "price": 11.39,
+      "gain_pct": 8.33,
+      "rvol": 0.56,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "ERAS",
+      "price": 19.4,
+      "gain_pct": 5.9,
+      "rvol": 0.17,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "VERA",
+      "price": 29.95,
+      "gain_pct": 3.94,
+      "rvol": 0.27,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
