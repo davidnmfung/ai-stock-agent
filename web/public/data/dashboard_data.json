@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23 19:29:58 UTC",
-  "total_signals": 530,
+  "last_updated": "2026-12-23 23:50:31 UTC",
+  "total_signals": 532,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -4770,6 +4770,24 @@
       "price": 29.95,
       "gain_pct": 3.94,
       "rvol": 0.27,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "WING",
+      "price": 161.46,
+      "gain_pct": 6.36,
+      "rvol": 1.15,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "POWI",
+      "price": 46.23,
+      "gain_pct": 7.49,
+      "rvol": 0.93,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
