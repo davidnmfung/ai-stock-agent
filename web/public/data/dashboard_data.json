@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24 23:42:50 UTC",
-  "total_signals": 542,
+  "last_updated": "2026-12-25 19:14:28 UTC",
+  "total_signals": 552,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -4874,6 +4874,96 @@
     },
     {
       "date": "2026-12-24",
+      "ticker": "TPR",
+      "price": 129.87,
+      "gain_pct": 4.22,
+      "rvol": 0.62,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "AGLT",
+      "price": 17.86,
+      "gain_pct": 16.66,
+      "rvol": 1.27,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "MAAS",
+      "price": 24.3,
+      "gain_pct": 19.76,
+      "rvol": 1.94,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "LYCA",
+      "price": 46.81,
+      "gain_pct": 9.47,
+      "rvol": 0.13,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "ONDS",
+      "price": 5.17,
+      "gain_pct": 6.93,
+      "rvol": 0.81,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "GLXY",
+      "price": 10.7,
+      "gain_pct": 7.0,
+      "rvol": 0.61,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "IREN",
+      "price": 13.74,
+      "gain_pct": 9.74,
+      "rvol": 0.79,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "XE",
+      "price": 10.75,
+      "gain_pct": 8.04,
+      "rvol": 0.56,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "MSTR",
+      "price": 65.9,
+      "gain_pct": 3.19,
+      "rvol": 0.97,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "GNRC",
+      "price": 239.55,
+      "gain_pct": 4.71,
+      "rvol": 1.43,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-25",
       "ticker": "TPR",
       "price": 129.87,
       "gain_pct": 4.22,
