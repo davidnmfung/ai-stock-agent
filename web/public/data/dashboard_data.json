@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25 23:28:15 UTC",
-  "total_signals": 552,
+  "last_updated": "2026-12-28 23:15:26 UTC",
+  "total_signals": 562,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -4968,6 +4968,96 @@
       "price": 129.87,
       "gain_pct": 4.22,
       "rvol": 0.62,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "NLST",
+      "price": 6.25,
+      "gain_pct": 19.96,
+      "rvol": 4.44,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "USAR",
+      "price": 6.89,
+      "gain_pct": 2.53,
+      "rvol": 2.21,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "PLBL",
+      "price": 7.86,
+      "gain_pct": 5.15,
+      "rvol": 1.27,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "YOU",
+      "price": 58.12,
+      "gain_pct": 6.94,
+      "rvol": 1.04,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "CIFR",
+      "price": 7.28,
+      "gain_pct": 10.14,
+      "rvol": 1.11,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "BOOT",
+      "price": 133.79,
+      "gain_pct": 4.06,
+      "rvol": 1.72,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "ASML",
+      "price": 1402.11,
+      "gain_pct": 3.63,
+      "rvol": 1.04,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "DLTR",
+      "price": 153.58,
+      "gain_pct": 3.86,
+      "rvol": 1.28,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "AB",
+      "price": 32.61,
+      "gain_pct": 3.82,
+      "rvol": 1.47,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "BSP",
+      "price": 43.01,
+      "gain_pct": 4.28,
+      "rvol": 0.86,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
