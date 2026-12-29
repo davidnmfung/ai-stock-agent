@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28 23:15:26 UTC",
-  "total_signals": 562,
+  "last_updated": "2026-12-29 20:40:08 UTC",
+  "total_signals": 572,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -5058,6 +5058,96 @@
       "price": 43.01,
       "gain_pct": 4.28,
       "rvol": 0.86,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "NGL",
+      "price": 17.08,
+      "gain_pct": 6.75,
+      "rvol": 2.46,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "IONQ",
+      "price": 32.15,
+      "gain_pct": 0.48,
+      "rvol": 2.72,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "MRNA",
+      "price": 251.99,
+      "gain_pct": 7.23,
+      "rvol": 0.97,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "BEP",
+      "price": 36.93,
+      "gain_pct": 6.27,
+      "rvol": 0.64,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "INSW",
+      "price": 117.79,
+      "gain_pct": 5.17,
+      "rvol": 1.24,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "PBF",
+      "price": 64.75,
+      "gain_pct": 4.58,
+      "rvol": 0.66,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "NMM",
+      "price": 100.09,
+      "gain_pct": 5.36,
+      "rvol": 3.65,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "OKTA",
+      "price": 242.57,
+      "gain_pct": 3.81,
+      "rvol": 1.17,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "USAR",
+      "price": 7.26,
+      "gain_pct": 2.76,
+      "rvol": 1.53,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "CMBT",
+      "price": 21.75,
+      "gain_pct": 3.3,
+      "rvol": 1.36,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
