@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01 01:34:03 UTC",
-  "total_signals": 594,
+  "last_updated": "2027-01-01 20:42:54 UTC",
+  "total_signals": 602,
   "win_rate_t1": 68.5,
   "signals": [
     {
@@ -5346,6 +5346,78 @@
       "price": 13.52,
       "gain_pct": -1.82,
       "rvol": 1.43,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "TGB",
+      "price": 7.19,
+      "gain_pct": 4.81,
+      "rvol": 9.5,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "HBM",
+      "price": 20.44,
+      "gain_pct": 2.46,
+      "rvol": 5.05,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "FCX",
+      "price": 56.3,
+      "gain_pct": 0.9,
+      "rvol": 6.16,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "SLS",
+      "price": 10.24,
+      "gain_pct": 7.23,
+      "rvol": 1.76,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "KC",
+      "price": 6.68,
+      "gain_pct": -2.91,
+      "rvol": 1.95,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "HCM",
+      "price": 14.45,
+      "gain_pct": 2.19,
+      "rvol": 3.75,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "AGLT",
+      "price": 13.97,
+      "gain_pct": 3.56,
+      "rvol": 0.67,
+      "ai_score": 5.0,
+      "catalyst": "無顯著即時新聞催化劑"
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "ERO",
+      "price": 20.19,
+      "gain_pct": -1.99,
+      "rvol": 2.64,
       "ai_score": 5.0,
       "catalyst": "無顯著即時新聞催化劑"
     }
